@@ -40,7 +40,6 @@ const jsonLd = {
   telephone: contact.phone.replace(/\s/g, ''),
   priceRange: '€€',
   founder: { '@type': 'Person', name: 'Alberto Martínez' },
-  sameAs: ['https://vontus.dev'],
   address: {
     '@type': 'PostalAddress',
     addressLocality: 'Torrevieja',
@@ -120,8 +119,7 @@ const jsonLd = {
       <div class="container">
         <span>© {year} Taller Martínez · {m.footer_location()}</span>
         <span>
-          <a href={`mailto:${contact.email}`}>{contact.email}</a> ·
-          <a href="https://vontus.dev" rel="noopener" target="_blank">vontus.dev</a>
+          <a href={`mailto:${contact.email}`}>{contact.email}</a>
         </span>
       </div>
     </footer>

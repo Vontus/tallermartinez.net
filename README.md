@@ -3,9 +3,6 @@
 Landing de **Taller Martínez** — informática para negocios locales: web, datos,
 copias de seguridad y redes sociales, llevado por una sola persona.
 
-Marca de servicios para empresas de Alberto Martínez (la cara más personal/dev
-vive en [vontus.dev](https://vontus.dev)).
-
 ## Stack
 
 - [Astro](https://astro.build) — sitio estático.
