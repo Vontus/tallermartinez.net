@@ -16,11 +16,10 @@ export const contact = {
 /** Which service card is the featured one (structural, not text). */
 export const featuredServiceIndex = 0;
 
-/** Tag + URL per "what I build" project — not translated, but the Moone link is locale-specific. */
-const projects: { tag: string; url: Record<Locale, string> }[] = [
+/** Tag + optional URL per "what I build" project — not translated; a URL may be locale-specific. */
+const projects: { tag: string; url?: Record<Locale, string> }[] = [
   { tag: 'Bot', url: { es: 'https://t.me/urbandictionarybot', en: 'https://t.me/urbandictionarybot' } },
-  { tag: 'App', url: { es: 'https://vontus.dev/moone', en: 'https://vontus.dev/en/moone' } },
-  { tag: 'Web', url: { es: 'https://vontus.dev', en: 'https://vontus.dev' } },
+  { tag: 'App' },
 ];
 
 /**
@@ -78,6 +77,5 @@ export function getAboutProjects() {
   return [
     { nombre: m.about_project_0_nombre(), desc: m.about_project_0_desc() },
     { nombre: m.about_project_1_nombre(), desc: m.about_project_1_desc() },
-    { nombre: m.about_project_2_nombre(), desc: m.about_project_2_desc() },
-  ].map((p, i) => ({ ...p, tag: projects[i].tag, url: projects[i].url[locale] }));
+  ].map((p, i) => ({ ...p, tag: projects[i].tag, url: projects[i].url?.[locale] }));
 }

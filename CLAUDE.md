@@ -5,9 +5,6 @@ informática de Alberto Martínez para **negocios locales** (autónomo): web, da
 copias de seguridad, redes sociales e **IA aplicada**, llevado por una sola
 persona, en Torrevieja, la provincia de Alicante y la Región de Murcia.
 
-> Marca separada de [vontus.dev](https://vontus.dev) (la cara personal/dev,
-> portfolio y código abierto). Taller Martínez es la cara de negocio/servicios.
-
 ## Posicionamiento y tono (para escribir copy)
 
 - **Target:** dueños de negocios locales pequeños, **no técnicos**. En la zona hay
